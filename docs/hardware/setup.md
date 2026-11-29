@@ -3,21 +3,36 @@
 This page applies to **both** applications — the ReachingBot app and the legacy
 ReachingBot Device Manager drive the same hardware over the same connection.
 
-Once the hardware is assembled and the [device drivers](drivers.md) are installed,
-pick the software you want to run:
+Once the hardware is assembled and connected (plus the [device drivers](drivers.md)
+if you connect over USB), pick the software you want to run:
 
 - [ReachingBot app](../app/index.md) — the current desktop app
 - [ReachingBot Device Manager](../rbdm/getting-started.md) — the legacy app, still required for video scoring
 
 ## Connection layout
 
-ReachingBots are connected to your PC via the supplied powered USB hub. Connect each ReachingBot to one of the 7 USB ports on the powered hub that are blue. These ports can supply power to the devices and also allow your PC to communicate with them too. The bottom most three can only supply power so should not be used.
+There are two ways to connect your ReachingBots to your PC. Choose the one that
+matches the hardware you have:
+
+| Option | What carries power and data | Device drivers needed? |
+| --- | --- | --- |
+| [USB hub](#option-1-usb-hub) | A powered USB hub, with one USB cable per ReachingBot | **Yes** — install the [device drivers](drivers.md) once per PC |
+| [PoE switch](#option-2-poe-switch) | A PoE (Power over Ethernet) switch, with one Ethernet cable per ReachingBot | **No** — skip the driver step |
+
+Both options work with either application.
+
+### Option 1: USB hub
+
+With this option, ReachingBots are connected to your PC via the supplied powered USB hub. Connect each ReachingBot to one of the 7 USB ports on the powered hub that are blue. These ports can supply power to the devices and also allow your PC to communicate with them too. The bottom most three can only supply power so should not be used.
 
 You can also connect your ReachingBot directly to your PC using the supplied USB A - USB C cable , but, be mindful that your PC may not be able to supply its required power, and lead to unstable behaviour. For this reason, it is recommended that the supplied powered USB hub is used.
 
 ![Group 9.png](../assets/Group_9.png)
 
-### Connecting with a PoE switch
+Once connected over USB, install the [device drivers](drivers.md) so your PC can
+recognise the ReachingBots.
+
+### Option 2: PoE switch
 
 If you're using a PoE (Power over Ethernet) switch instead of the USB hub, a single Ethernet cable carries both power and data from the switch to each ReachingBot. A PoE splitter next to each ReachingBot separates that into power and data for the Raspberry Pi:
 
@@ -34,11 +49,7 @@ The detail at the bottom of the diagram shows where the two splitter leads plug 
 
 ![Connecting ReachingBots to a PoE switch](../assets/poe-connection-layout.svg)
 
-## Before you begin
-
-Your ReachingBot may arrive disassembled for safe travel. Please screw together the components indicated by the red arrows in the image above before continuing.
-
-![Screws to assemble before first use](../assets/rb_screw.png)
+You don't need to install the device drivers when connecting with a PoE switch.
 
 ## Chamber assembly
 
@@ -76,4 +87,6 @@ Note, when the dispenser is positioned in the “shaping” position, i.e. as cl
 
 ## Next
 
-Install the [device drivers](drivers.md) — you only need to do this once per PC.
+- **Connected with the USB hub?** Install the [device drivers](drivers.md) — you only need to do this once per PC.
+- **Connected with a PoE switch?** No drivers are needed. Go straight to the
+  [ReachingBot app](../app/install.md) or [ReachingBot Device Manager](../rbdm/getting-started.md).

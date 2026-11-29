@@ -7,8 +7,9 @@ Nothing else needs installing alongside the app. The Python backend is frozen
 into the bundle, so an installed copy needs neither Python nor `uv` on the
 machine.
 
-Before installing, make sure the hardware is assembled and the
-[device drivers](../hardware/drivers.md) are in place.
+Before installing, make sure the hardware is assembled and connected. If you
+connect over USB, also install the [device drivers](../hardware/drivers.md); a PoE
+switch connection needs no drivers.
 
 ## Requirements
 
