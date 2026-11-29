@@ -48,7 +48,29 @@ Chambers are made from clear acrylic panels that assemble together using the sup
   <iframe src="https://www.youtube.com/embed/szwCmlw77bg" title="Chamber assembly" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 
-The chamber remains in a fixed position relative to the dispensing unit. The dispensing unit can be moved via the guides within the aluminium base and fixed together with the clamps.
+### Positioning the reservoir
+
+The chamber remains in a fixed position; it is the reservoir (dispensing unit) that moves. Four pins under the reservoir run in guide slots in the acrylic base, and a clamp on each side of the reservoir holds it in place.
+
+![The reservoir on the acrylic base in front of the chamber, with one of its clamps circled](../assets/hardware/reservoir-overview.svg)
+
+The reservoir can:
+
+- **slide forwards or back** along the guides, towards or away from the chamber's front panel. In the shaping position it touches the front panel; in the furthest position it sits 5 mm back.
+- **shift sideways** by 2.5 mm either way, to line up the spoon with the slot in the front panel. This is only possible in the furthest position.
+
+It cannot be raised or lowered.
+
+To move the reservoir:
+
+1. Loosen both clamps.
+2. Slide the reservoir towards or away from the front panel, or shift it to one side.
+3. Line up the spoon with the slot in the front panel.
+4. Tighten both clamps.
+
+![Top views of the reservoir in the shaping position, touching the front panel, and in the furthest position, 5 mm back, with a to-scale drawing of a guide slot](../assets/hardware/reservoir-positions.svg)
+
+![Close-up of a reservoir clamp and a guide pin](../assets/hardware/reservoir-clamp.svg)
 
 Note, when the dispenser is positioned in the “shaping” position, i.e. as close to the front panel of the chamber as possible, the backdrop will need to be positioned within the chamber. This can be re-positioned to the outside of the chamber once the animal learns to grasp for pellets with the dispenser in its furthest position if the user wishes to do so.
 
