@@ -35,10 +35,12 @@ they can be used together or interchangeably — see
 
 ## Start here
 
-Whichever application you use, set the hardware up first:
+Whichever application you use, set the hardware up first. ReachingBots connect to
+your PC either through a powered USB hub or a PoE switch — see
+[Connection layout](hardware/setup.md#connection-layout).
 
 1. [Hardware setup and assembly](hardware/setup.md)
-2. [Device drivers](hardware/drivers.md)
+2. [Device drivers](hardware/drivers.md) — USB connections only; skip if you use a PoE switch
 
 ## Reference
 

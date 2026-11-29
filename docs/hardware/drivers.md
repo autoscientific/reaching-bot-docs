@@ -1,6 +1,12 @@
 # Device drivers
 
-Before either application can recognise your devices, you will first need to change the device drivers. You will only need to do this once for any given PC you chose to use with your devices. You will also only need to do this for one ReachingBot, not each one.
+!!! info "Only needed for USB connections"
+    You only need these drivers if your ReachingBots connect to your PC over **USB**
+    (through the powered USB hub, or directly with a USB cable). If you connect them
+    with a **PoE switch**, skip this page. See
+    [Connection layout](setup.md#connection-layout) for both options.
+
+If you are connecting over USB, before either application can recognise your devices, you will first need to change the device drivers. You will only need to do this once for any given PC you chose to use with your devices. You will also only need to do this for one ReachingBot, not each one.
 
 !!! note
     This step is the same whether you go on to use the [ReachingBot app](../app/index.md) or the legacy [ReachingBot Device Manager](../rbdm/getting-started.md). The video below was recorded with Device Manager, but the driver steps are identical.

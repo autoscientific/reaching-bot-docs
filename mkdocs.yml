@@ -36,7 +36,7 @@ nav:
   - Home: index.md
   - Hardware:
       - Setup and assembly: hardware/setup.md
-      - Device drivers: hardware/drivers.md
+      - Device drivers (USB only): hardware/drivers.md
   - ReachingBot app:
       - app/index.md
       - Install: app/install.md

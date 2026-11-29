@@ -6,10 +6,10 @@
     video scoring. For new work, see the [ReachingBot app](../app/index.md), and
     [Moving from Device Manager](../app/migrating.md) for how the two compare.
 
-Before installing, assemble the hardware and install the drivers:
+Before installing, assemble the hardware and, if you connect over USB, install the drivers:
 
 1. [Hardware setup and assembly](../hardware/setup.md)
-2. [Device drivers](../hardware/drivers.md)
+2. [Device drivers](../hardware/drivers.md) (USB connections only; skip if you use a PoE switch)
 
 ## Installation of ReachingBot Device Manager
 

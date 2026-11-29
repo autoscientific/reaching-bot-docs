@@ -53,7 +53,7 @@ lists them.
 ## Getting started
 
 1. [Hardware setup and assembly](../hardware/setup.md)
-2. [Device drivers](../hardware/drivers.md)
+2. [Device drivers](../hardware/drivers.md) (USB connections only; skip if you use a PoE switch)
 3. [Install the app](install.md)
 4. [Build a configuration](configuration-builder.md)
 5. [Run a session](devices.md)
